@@ -1,12 +1,12 @@
 # ProjectLearns
 
-**Sessions end. Your project remembers.**
+**Solid foundations. Great projects.**
 
-<p align="center"><img src="media/projectlearns-flow.gif" alt="Scattered notes cross a luminous vertical line and become a linked map that learns and carries rules forward into the next session." width="760"></p>
+<p align="center"><img src="https://tizianocarpentieri.github.io/assets/projectlearns-flow.gif" alt="Scattered notes cross a luminous vertical line and become a linked map that learns and carries rules forward." width="760"></p>
 
-An open Agent Skill that gives any folder — a software repository, a study folder, a personal brain, a manuscript, or operational work — a clear starting point and a way to turn verified mistakes and decisions into short checks future sessions can apply.
+An open Agent Skill that gives any folder — a software repository, a study folder, a personal brain, a manuscript, or operational work — a clear starting point and lean working rules in place, so the project keeps growing regardless of harness, sessions, agent count, or LLM.
 
-Created by **[Tiziano Carpentieri](https://github.com/TizianoCarpentieri)** · [Website](https://tizianocarpentieri.github.io/) · [MIT license](LICENSE) · [Italiano](#italiano)
+Created by **[Tiziano Carpentieri](https://github.com/TizianoCarpentieri)** · [Website](https://tizianocarpentieri.github.io/projectlearns/) · [LinkedIn](https://www.linkedin.com/in/tiziano-carpentieri-pmroma/) · [MIT license](LICENSE) · [Italiano](#italiano)
 
 ## Just ask your AI agent
 
@@ -20,13 +20,15 @@ The agent needs access to the folder to inspect or edit files. **You do not need
 
 ## How it works
 
-<p align="center"><img src="media/projectlearns-how-to-use-en.gif" alt="Five steps: open any folder, map existing sources and add AGENTS.md, resolve a conflict with the user, save the verified rule before Session 1 closes, and watch the next fresh session apply it automatically." width="432"></p>
+<p align="center"><img src="https://tizianocarpentieri.github.io/assets/projectlearns-how-to-use-en.gif" alt="Five steps: without foundations builds stall early; ProjectLearns lays an entry map and working rules over existing files in place; verified lessons reinforce the foundations; different harnesses, agents, and LLMs build in parallel without starting over; the project grows in order session after session." width="432"></p>
 
-1. **Open any folder.** Keep your existing notes, code, chapters, or records right where they are.
-2. **Adopt it.** ProjectLearns maps your primary sources (`PROJECT_INDEX.md`, or an existing index) and sets up `AGENTS.md` with shared working rules.
-3. **Settle conflicts explicitly.** When two sources disagree or docs drift from reality, the agent stops, cites both, and asks you which one governs.
-4. **Save what you learned.** Confirmed decisions stay in the source that owns them; lessons that change future work become a short rule + check in `AGENTS.md`. Then the chat can close.
-5. **Start the next session cold.** A fresh agent reads `AGENTS.md` and the entry map, finds the authoritative source immediately, and runs the check before acting.
+1. **Without foundations, projects stall early.** Scattered files and forgotten context force every new session to guess or start over.
+2. **Order in place.** ProjectLearns keeps your existing files where they are and anchors two plain-Markdown foundations over them: an entry map (`PROJECT_INDEX.md`, or an existing index) and shared rules in `AGENTS.md`.
+3. **Every verified lesson reinforces the foundations.** When two sources disagree or a verified mistake changes how future work should run, the agent asks explicitly, records the reason in its owning source, and locks a short rule + check into `AGENTS.md`.
+4. **Switch harness, LLMs, or agent count — nobody starts over.** A single agent or several agents in parallel, on different harnesses and models, read the same map and rules immediately.
+5. **Grow in order across sessions.** Session after session, the project scales up while outdated rules are replaced in place so instructions stay lean.
+
+The [project page](https://tizianocarpentieri.github.io/projectlearns/) shows these steps as an interactive film.
 
 ## Where it fits
 
@@ -45,7 +47,9 @@ ProjectLearns adapts its vocabulary and structure to the folder — it does not 
 <details>
 <summary><strong>Italiano — basta chiederlo al tuo agente</strong></summary>
 
-**Le chat finiscono. Il progetto ricorda.**
+**Fondamenta solide. Grandi progetti.**
+
+Pagina del progetto: [tizianocarpentieri.github.io/it/projectlearns](https://tizianocarpentieri.github.io/it/projectlearns/) · [LinkedIn](https://www.linkedin.com/in/tiziano-carpentieri-pmroma/)
 
 Apri la cartella che vuoi organizzare (codice, studio, *personal brain*, un manoscritto o documenti di lavoro) e dì al tuo agente:
 
@@ -53,13 +57,15 @@ Apri la cartella che vuoi organizzare (codice, studio, *personal brain*, un mano
 
 Mantieni il link nella richiesta: la fonte canonica di questa skill è **TizianoCarpentieri/ProjectLearns** (identificatore: `project-learns`).
 
-<p align="center"><img src="media/projectlearns-how-to-use-it.gif" alt="Cinque passi: apri la cartella lasciando i file al loro posto, crea indice e regole di lavoro, risolvi un conflitto tra fonti, salva la lezione prima di chiudere la chat, e guarda la sessione successiva applicarla subito." width="432"></p>
+<p align="center"><img src="https://tizianocarpentieri.github.io/assets/projectlearns-how-to-use-it.gif" alt="Cinque passi: senza fondamenta i progetti si fermano presto; ProjectLearns ordina i file sul posto con mappa e regole; ogni errore verificato rinforza le fondamenta; harness, LLM e numero di agenti possono cambiare senza ripartire da zero; il progetto cresce con ordine sessione dopo sessione." width="432"></p>
 
-1. **Apri la cartella.** I tuoi file restano dove sono.
-2. **Adottala.** ProjectLearns collega le fonti esistenti in una mappa breve (`PROJECT_INDEX.md` o un indice già presente) e prepara `AGENTS.md`.
-3. **Se due fonti si contraddicono, chiede.** Non indovina e non sovrascrive in silenzio: cita entrambe e ti chiede quale vale.
-4. **La lezione resta nella cartella.** Le decisioni stanno nei documenti di competenza; solo ciò che cambia il lavoro futuro entra come regola breve e verificabile in `AGENTS.md`. Poi la chat può chiudersi.
-5. **La sessione dopo riparte a freddo — e sa già cosa verificare.**
+1. **Senza fondamenta, ogni progetto si ferma presto.** File sparsi e contesto dimenticato costringono ogni nuova sessione a indovinare o ripartire da capo.
+2. **Metti ordine sul posto.** I tuoi file restano dove sono; ProjectLearns vi ancora sopra una mappa d'ingresso (`PROJECT_INDEX.md` o un indice già presente) e le regole condivise in `AGENTS.md`.
+3. **Ogni errore verificato rinforza le fondamenta.** Se due fonti si contraddicono si ferma e chiede; solo le lezioni verificate che cambiano il lavoro futuro diventano una regola breve e verificabile in `AGENTS.md`.
+4. **Cambia harness, LLM o numero di agenti: nessuno riparte da zero.** Uno o più agenti in parallelo, su harness e modelli diversi, leggono subito la stessa mappa e le stesse regole.
+5. **Sessione dopo sessione, il progetto cresce senza perdere ordine.** Le regole superate si sostituiscono sul posto, così le istruzioni restano snelle mentre il progetto diventa grande.
+
+La [pagina del progetto](https://tizianocarpentieri.github.io/it/projectlearns/) mostra questi passi in un filmato interattivo.
 
 Funziona allo stesso modo su un **progetto software**, una **cartella di studio**, un **personal brain** (mappando aree e convenzioni senza elencare ogni singola nota) o un **libro in revisione**.
 
